@@ -1,9 +1,9 @@
 [
   {
-    "description": "4.2.20_324 - SourceTree for Mac",
+    "description": "4.2.21_326 - SourceTree for Mac",
     "edition": "Standard",
-    "zipUrl": "https://product-downloads.atlassian.com/software/sourcetree/ga/Sourcetree_4.2.20_324.zip",
-    "version": "4.2.20_324",
+    "zipUrl": "https://product-downloads.atlassian.com/software/sourcetree/ga/Sourcetree_4.2.21_326.zip",
+    "version": "4.2.21_326",
     "platform": "Mac",
     "released": null,
     "type": "Binary"
